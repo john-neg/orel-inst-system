@@ -35,6 +35,7 @@ def generate_stable_staff_report(db_data: dict | None, busy_types: dict, branche
             название файла
     """
 
+    del branches['1'] #косяк для филиала, удаляем Брянск, допилить в будущем
     if not db_data or not branches:
         return "no data or branches"
     else:
